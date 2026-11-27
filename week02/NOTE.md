@@ -1,7 +1,7 @@
 # week02 Optional
 
 > **氏名：** 竹岡修一
-> **最終更新：** 2026-11-16
+> **最終更新：** 2026-11-27
 > **AI利用レベル：** 演習は 2（生成コード可・4点セット必須）
 > **リファレンス：** swift-grammar-code の [`reference/02_optional.md`](https://github.com/NakasenJEC/swift-grammar-code/blob/main/reference/02_optional.md)
 
@@ -25,9 +25,10 @@
 
 
 **自分の言葉での説明（何を受け取り、何をして、何を返す）：**
-
+scoreOf から山田一郎と鈴木の点数を取り出す。名簿にいない人は0点にする
 
 **壊す実験（何を変えたら、何が起きたか）：**
+鈴木の行の scoreOf 0 を scoreOf 50 に変えたら、「演習1」のチェックが NG になった
 
 
 ### 演習2：（演習の名前）
