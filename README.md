@@ -27,9 +27,9 @@
 
 | 週 | 単元 | リファレンス | ファイル | 状態 |
 |---|------|------|------|------|
-| 日専祭 | 展示アプリ | — | [festival/README.md](festival/README.md) ／ [festival/READING.md](festival/READING.md) | 未着手 |
-| week01 | 型と制御構文の再確認、配列・辞書・範囲 | 01 | [week01/NOTE.md](week01/NOTE.md) ／ [week01/main.swift](week01/main.swift) | 未着手 |
-| week02 | Optional | 02 | [week02/NOTE.md](week02/NOTE.md) ／ [week02/main.swift](week02/main.swift) | 未着手 |
+| 日専祭 | 展示アプリ | — | [festival/README.md](festival/README.md) ／ [festival/READING.md](festival/READING.md) | ✅ 完了 |
+| week01 | 型と制御構文の再確認、配列・辞書・範囲 | 01 | [week01/NOTE.md](week01/NOTE.md) ／ [week01/main.swift](week01/main.swift) | ✅ 完了 |
+| week02 | Optional | 02 | [week02/NOTE.md](week02/NOTE.md) ／ [week02/main.swift](week02/main.swift) | ✅ 完了 |
 | week03 | 関数とタプル | 03 | [week03/NOTE.md](week03/NOTE.md) ／ [week03/main.swift](week03/main.swift) | 未着手 |
 | week04 | 構造体とクラス、値型と参照型 | 04 | [week04/NOTE.md](week04/NOTE.md) ／ [week04/main.swift](week04/main.swift) | 未着手 |
 | week05 | 列挙型と switch | 05 | [week05/NOTE.md](week05/NOTE.md) ／ [week05/main.swift](week05/main.swift) | 未着手 |
