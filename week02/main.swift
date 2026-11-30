@@ -113,9 +113,13 @@ print(describe(name: "鈴木", in: scoreOf))
 // 演習1: ?? を使って、山田一郎と鈴木の点数を取り出してください
 //        名簿に無い人は 0 点として扱います
 
-var yamadaScore =  scoreOf["山田一郎"] ?? 0
-var suzukiPoint =  scoreOf["鈴木"] ?? 0
+
 // ここに書く
+var yamadaScore = -1
+var suzukiPoint = -1
+
+yamadaScore = scoreOf["山田一郎"] ?? 0
+suzukiPoint = scoreOf["鈴木"] ?? 0
 
 check("演習1 山田一郎は91点", yamadaScore == 91)
 check("演習1 鈴木は名簿に無いので0点", suzukiPoint == 0)
@@ -127,7 +131,12 @@ let wanted = ["電子太郎", "鈴木", "グエン・アン", "田中"]
 var found: [String] = []
 var foundTotal = 0
 // ここに書く
-
+for name in wanted {
+    if let score = scoreOf[name] {
+        found.append(name)
+        foundTotal += score
+    }
+}
 check("演習2 見つかったのは2名", found.count == 2)
 check("演習2 並び順は wanted のまま", found == ["電子太郎", "グエン・アン"])
 check("演習2 2人の合計は154点", foundTotal == 154)
@@ -137,9 +146,16 @@ check("演習2 2人の合計は154点", foundTotal == 154)
 
 func judge(name: String, in table: [String: Int]) -> String {
     // ここに書く
-    return "（まだ書いていません）"
-}
+    guard let score = table[name] else {
+           return "名簿にありません"
+       }
 
+       if score >= 60 {
+           return "合格"
+       } else {
+           return "再テスト"
+       }
+   }
 check("演習3 山田一郎は合格", judge(name: "山田一郎", in: scoreOf) == "合格")
 check("演習3 電子花子は再テスト", judge(name: "電子花子", in: scoreOf) == "再テスト")
 check("演習3 佐藤みなみは合格", judge(name: "佐藤みなみ", in: scoreOf) == "合格")
