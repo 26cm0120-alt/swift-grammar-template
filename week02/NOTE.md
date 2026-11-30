@@ -41,6 +41,30 @@ scoreOf から山田一郎と鈴木の点数を取り出す。名簿にいない
 
 
 ### 演習2：名簿にいる人だけを集める
+```Swift
+let wanted = ["電子太郎", "鈴木", "グエン・アン", "田中"]
+var found: [String] = []
+var foundTotal = 0
+// ここに書く
+for name in wanted {
+    if let score = scoreOf[name] {
+        found.append(name)
+        foundTotal += score
+    }
+}
+check("演習2 見つかったのは2名", found.count == 2)
+check("演習2 並び順は wanted のまま", found == ["電子太郎", "グエン・アン"])
+check("演習2 2人の合計は154点", foundTotal == 154)
+```
+**使ったプロンプト：**
+
+**AIの出力から自分が変えた点：**
+
+**自分の言葉での説明（何を受け取り、何をして、何を返す）：**
+
+**壊す実験（何を変えたら、何が起きたか）：**
+
+### 演習3：guard let を使った関数
 
 **使ったプロンプト：**
 
