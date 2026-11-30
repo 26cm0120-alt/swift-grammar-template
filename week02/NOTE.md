@@ -14,11 +14,13 @@
 
 ## 2. 演習の記録（4点セット）
 
-### 演習1：（演習の名前）
+### 演習1：?? を使った値の取得
 ```Swift
-var yamadaScore =  scoreOf["山田一郎"] ?? 0
-var suzukiPoint =  scoreOf["鈴木"] ?? 0
-// ここに書く
+var yamadaScore = -1
+var suzukiPoint = -1
+
+yamadaScore = scoreOf["山田一郎"] ?? 0
+suzukiPoint = scoreOf["鈴木"] ?? 0
 
 check("演習1 山田一郎は91点", yamadaScore == 91)
 check("演習1 鈴木は名簿に無いので0点", suzukiPoint == 0)
