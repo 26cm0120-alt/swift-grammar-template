@@ -15,7 +15,14 @@
 ## 2. 演習の記録（4点セット）
 
 ### 演習1：（演習の名前）
+```Swift
+var yamadaScore =  scoreOf["山田一郎"] ?? 0
+var suzukiPoint =  scoreOf["鈴木"] ?? 0
+// ここに書く
 
+check("演習1 山田一郎は91点", yamadaScore == 91)
+check("演習1 鈴木は名簿に無いので0点", suzukiPoint == 0)
+```
 **使ったプロンプト：**
 （生成AIに入力した文をそのまま貼る。自分で書いた場合は「自分で書いた」と書く）
 自分で書いた
