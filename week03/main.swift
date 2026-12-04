@@ -1,5 +1,3 @@
-// week03 の演習を終えた main.swift を、このファイルに Upload files で上書きしてください。
-// 教材コードは swift-grammar-code の week03/main.swift を Raw 表示から全選択コピーして Xcode に貼ります。
 // week03: 関数
 // このプログラムは、名簿（名前から点数を引く辞書）を使って、
 // 点数を表示する関数や、合格かどうかを判定する関数を作ります。
@@ -87,3 +85,84 @@ func group(score: Int) -> String{
 }
 print(group(score:72)) //上位
 print(group(score:55)) //下位
+
+
+func jodge(score: Int ) ->  String {
+    if score >= 60 {
+        return "合格"
+    }
+    return "不合格"
+}
+print(jodge(score: 82))
+//合格
+func findScore(name: String) -> Int? {
+    return scoreOf[name]
+}
+let guest = "鈴木"
+if let score = findScore(name: guest) {
+    print("\(guest)は\(score)点です")
+}else{
+    print("\(guest)は名簿にありません")
+}
+//鈴木は名簿にありません
+let guestPoint = findScore(name: guest) ?? 0
+print(guestPoint)
+//0
+let nameOf: [Int: String] = [
+    1: "電子太郎",
+    2: "電子花子",
+    4: "山田一郎",
+]
+func findName(number: Int) -> String?{
+    return nameOf[number]
+}
+print(findName(number: 2) ?? "いません")
+//電子花子
+if let found = findName(number: 9) {
+    print("9番は\(found)です")
+}else{
+    print("9番は、いません")
+}
+//9番は、いません
+
+
+//(着地点 guard let)
+func describe(name: String) -> String {
+    guard let score = scoreOf[name] else {
+        return "\(name)は名簿にありません"
+    }
+    return "\(name)は\(score)点です"
+}
+print(describe(name: "山田一郎"))   // 山田一郎は 91 点です
+//guard let と　if let の比較
+func describe2(name: String) -> String{
+    if let score = scoreOf[name] {
+        return"\(name)は\(score)点です"
+    }else {
+        return "\(name)はありません"
+    }
+}
+
+func callName(number: Int ) -> String {
+    guard let found = nameOf[number] else{
+        return "\(number)番は、いません"
+    }
+    return "\(number)番は、\(found)です"
+}
+print(callName(number: 3)) //3番は山田一郎です
+print(callName(number: 9)) //9番は、いません
+
+func judge(name:String) -> String {
+    guard let score = scoreOf[name] else{
+        return "名簿にありません"
+    }
+    if  score >= 60 {
+        return "合格"
+    }else{
+        return "再テスト"
+    }
+}
+check("演習 山田一郎は合格", judge(name: "山田一郎") == "合格")
+check("演習 電子花子は再テスト", judge(name: "電子花子") == "再テスト")
+check("演習 佐藤みなみは合格", judge(name: "佐藤みなみ") == "合格")
+check("演習 鈴木は名簿にありません", judge(name: "鈴木") == "名簿にありません")
