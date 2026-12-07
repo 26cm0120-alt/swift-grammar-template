@@ -11,7 +11,7 @@
 なぜ大事だと思ったか（自分の言葉で）：　この書き方を使い分けられることによって、書き方の長さや読みやすさが変わると思った。また、名簿から合計を求めるだけなら〜や点数で合否を出す際に点数がないと〜など作成したい処理内容も理解していなきゃ書けないと思った。
 
 短いコードの例：
-
+```Swift
 func judge(name: String, in table: [String: Int]) -> String {
 
     guard let score = table[name] else {
@@ -24,4 +24,4 @@ func judge(name: String, in table: [String: Int]) -> String {
         return "再テスト"
     }
 }
-
+```
