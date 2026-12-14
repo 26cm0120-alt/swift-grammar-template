@@ -1,5 +1,3 @@
-// week04 の演習を終えた main.swift を、このファイルに Upload files で上書きしてください。
-// 教材コードは swift-grammar-code の week04/main.swift を Raw 表示から全選択コピーして Xcode に貼ります。
 // week04: 構造体とクラス
 // このプログラムは、名前と点数のような「いくつかの値」を1つにまとめて扱う書き方を練習します。
 //
@@ -72,3 +70,73 @@ struct Book {
 }
 let book = Book(title: "Swift入門",pages: 320)
 print("\(book.title)は \(book.pages)ページです")
+
+var jiro = Student(name: "電子太郎", score: 58)
+jiro.score = 72
+print(jiro.score)
+//jiro.name = "電子三浪"
+//print(jiro.name)
+
+//taro.score = 100
+
+let before = Student(name: "電子花子" , score: 55)
+var after = before
+after.score = 75
+print(before.score) // 55
+print(after.score)  // 72
+
+struct Drink {
+    var name: String
+    var price: Int
+}
+var tea = Drink(name: "お茶", price: 120)
+tea.price = 120
+print(tea.price) // 120
+
+let coffee = Drink(name: "コーヒー", price: 200)
+var iceCoffee = coffee
+iceCoffee.name = "アイスコーヒー"
+print(coffee.name) // コーヒー
+print(iceCoffee.name) // アイスコーヒー
+
+class Card {
+    var name: String
+    var score: Int
+    init(name: String, score: Int) {
+        self.name = name
+        self.score = score
+    }
+}
+
+let card = Card(name: "電子太郎", score: 82)
+print("\(card.name)は \(card.score)点です。")
+
+let sameCard = card
+sameCard.score = 90
+print(card.score) // 90
+
+
+class Room {
+    var name: String
+    var seats: Int
+    init(name: String, seats: Int) {
+        self.name = name
+        self.seats = seats
+    }
+}
+
+let room = Room(name: "301教室", seats: 40)
+let sameRoom = room
+sameRoom.seats = 42
+print(room.seats) // 42
+
+class Club {
+    var name: String
+    var members: Int
+    init(name: String, members: Int) {
+        self.name = name
+        self.members = members
+    }
+}
+let club = Club(name: "軽音部", members: 12)
+print("\(club.name)は \(club.members) 人です")   // 軽音部は 12 人です
