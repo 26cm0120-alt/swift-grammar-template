@@ -18,7 +18,7 @@ Swiftの構造体`struct` と`class`は複数のデータを1つにまとめて�
 
 # 短いコードの例
 
-点数が存在しなければ、合格判定そのものができないとのこと
+タプル？の中身を変えたらエラーになる
 ```Swift
 struct Student {
     var name: String
