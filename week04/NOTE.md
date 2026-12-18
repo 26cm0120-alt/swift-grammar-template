@@ -7,26 +7,25 @@
 
 # いちばん大事だと思ったこと
 
-`if let` と`guard let`の使い分けは値があるかないかで処理条件を変えたい時に変えることと、関数はfuncで書き始め、関数名、引数、引数の型を指定する
+Swiftの構造体`struct` と`class`は複数のデータを1つにまとめて管理する仕組みだということ　`struct` は値型で`class`は参照型という違いがある。
 
 # なぜ大事だと思ったか（自分の言葉で）
 
-この書き方を使い分けられることによって、書き方の長さや読みやすさが変わると思った。また、名簿から合計を求めるだけなら〜や点数で合否を出す際に点数がないと〜など作成したい処理内容も理解していなきゃ書けないと思った。
+構造体とクラスを使うことで、名前や点数、商品名や価格など、関連するデータをまとめて管理できることが分かった。
+
+また、同じデータをコピーして個別に変更したい場合は`struct` 、複数の場所から同じデータを共有して変更したい場合は`class`が適しているといった使い分けが必要だと感じた。
+
 
 # 短いコードの例
 
 点数が存在しなければ、合格判定そのものができないとのこと
 ```Swift
-func judge(name: String, in table: [String: Int]) -> String {
-
-    guard let score = table[name] else {
-        return "名簿にありません"
-    }
-
-    if score >= 60 {
-        return "合格"
-    } else {
-        return "再テスト"
-    }
+struct Student {
+    var name: String
+    var score: Int
 }
+
+let taro = Student(name: "電子太郎", score: 82)
+
+print("\(taro.name)は\(taro.score)点です。")
 ```
