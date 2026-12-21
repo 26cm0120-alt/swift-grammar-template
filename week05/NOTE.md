@@ -7,7 +7,7 @@
 
 # いちばん大事だと思ったこと
 
-Swiftの構造体`struct` と`class`は複数のデータを1つにまとめて管理する仕組みだということ　`struct` は値型で`class`は参照型という違いがある。
+Swiftの列挙型`enum` は予め
 
 # なぜ大事だと思ったか（自分の言葉で）
 
@@ -20,12 +20,24 @@ Swiftの構造体`struct` と`class`は複数のデータを1つにまとめて�
 
 タプル？の中身を変えたらエラーになる
 ```Swift
-struct Student {
-    var name: String
-    var score: Int
+enum Grade {
+    case good
+    case pass
+    case fail
 }
 
-let taro = Student(name: "電子太郎", score: 82)
+func judgeGrade(score: Int) -> Grade {
+    switch score {
+    case 80...100:
+        return .good
+    case 60..<80:
+        return .pass
+    default:
+        return .fail
+    }
+}
 
-print("\(taro.name)は\(taro.score)点です。")
+print(judgeGrade(score: 72))
+
+
 ```
