@@ -51,7 +51,7 @@
 | week02 | Optional | 02 | [week02/NOTE.md](week02/NOTE.md) ／ [week02/main.swift](week02/main.swift) | ✅ 完了 |
 | week03 | 関数とタプル | 03 | [week03/NOTE.md](week03/NOTE.md) ／ [week03/main.swift](week03/main.swift) | ✅ 完了 |
 | week04 | 構造体とクラス、値型と参照型 | 04 | [week04/NOTE.md](week04/NOTE.md) ／ [week04/main.swift](week04/main.swift) | ✅ 完了 |
-| week05 | 列挙型と switch | 05 | [week05/NOTE.md](week05/NOTE.md) ／ [week05/main.swift](week05/main.swift) | 未着手 |
+| week05 | 列挙型と switch | 05 | [week05/NOTE.md](week05/NOTE.md) ／ [week05/main.swift](week05/main.swift) | ✅ 完了  |
 | week06 | クロージャと高階関数 | 06 | [week06/NOTE.md](week06/NOTE.md) ／ [week06/main.swift](week06/main.swift) | 未着手 |
 | week07 | プロトコルと extension | 07 | [week07/NOTE.md](week07/NOTE.md) ／ [week07/main.swift](week07/main.swift) | 未着手 |
 | week08 | エラー処理とジェネリクス入門 | 08 | [week08/NOTE.md](week08/NOTE.md) ／ [week08/main.swift](week08/main.swift) | 未着手 |
